@@ -1,0 +1,10 @@
+# Prettier defaults for Electron + Vite + React templates # Shared baseline so every project formats the same way
+singleQuote: true # Prefer 'single quotes' in JavaScript/TypeScript strings
+semi: true # Keep semicolons to avoid ASI pitfalls and match most style guides
+printWidth: 100 # Wrap lines after 100 characters to keep diffs readable on smaller screens
+trailingComma: es5 # Allow trailing commas in places supported since ES5 (objects, arrays, etc.)
+tabWidth: 2 # Indent with two spaces to match common React conventions
+useTabs: false # Use spaces instead of hard tab characters for consistent alignment
+bracketSpacing: true # Insert spaces inside object braces, e.g. { hello: 'world' }
+arrowParens: always # Always wrap arrow-function params in parentheses for clarity and easier refactors
+endOfLine: lf # Force LF endings so repos stay consistent across Git, macOS, and Linux; Windows editors convert automatically
